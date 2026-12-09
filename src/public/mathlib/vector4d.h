@@ -23,6 +23,8 @@
 #include "tier0/dbg.h"
 #include "mathlib/math_pfns.h"
 
+#include "vector.h"
+
 // forward declarations
 class Vector;
 class Vector2D;
